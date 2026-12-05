@@ -1,10 +1,10 @@
-### <div align="center">Vincent Ko | Front-End Developer 👨‍💻</div>
+### <div align="center">Vincent Ko | Front-End Engineer 👨‍💻</div>
 <div align="center">
-<!--   <a href="https://www.linkedin.com/in/vincent-ko-12345678/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a> -->
   <a href="https://vincentko.top">
     <img src="https://img.shields.io/badge/Blog-3b5998?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog">
+  </a>
+  <a href="https://weavertab.work">
+    <img src="https://img.shields.io/badge/Weaver-weavertab.work-2F855A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Weaver">
   </a>
   <a href="mailto:im.vincentko@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
@@ -14,22 +14,39 @@
 <br/>
 
 #### About Me
-- **💼** Currently working on front-end development for big data platforms.
-- **🌱** Continuously learning and sharing insights on [VK's Blog](https://vincentko.top).
-- **📍** Based in Shenzhen, Guangdong.
-- **📧** Reach out to me at [im.vincentko@gmail.com](mailto:im.vincentko@gmail.com).
+- **💼** Front-end engineer building large-scale big-data & AI-ops platforms — dashboards, visual tooling and AI assistants that real operators use every day.
+- **🚀** Indie builder behind [**Weaver**](https://weavertab.work) — a calmer new-tab workspace for Chrome, now live on the Chrome Web Store.
+- **🧩** Forward-deployed engineer (FDE) — I take AI agents from prototype to production for real teams, end to end.
+- **🌱** Writing about front-end, AI and product on [VK's Blog](https://vincentko.top).
+- **📍** Shenzhen, Guangdong &nbsp;·&nbsp; **📧** [im.vincentko@gmail.com](mailto:im.vincentko@gmail.com)
 
 <br/>
 
-## My Projects
+## What I'm Building
 
-### <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; background-color: #f7f7f7;">Vika Browser Extension</div>
-Enhances browsing with AI. Features include quick page awakening, AI chat, and page summarization.
-- [View Project](https://github.com/forrany/Vika-Browser-Extension)
+### <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; background-color: #f7f7f7;">Weaver — your new tab, finally tidy</div>
+A new-tab workspace for Chrome that gathers your bookmarks, open tabs and sticky notes into one calm, local-first space — with optional object-level sync in Weaver Pro, and AI Organize on the way.
+- 🌐 [weavertab.work](https://weavertab.work) &nbsp;·&nbsp; 🧩 [Add to Chrome](https://chromewebstore.google.com/detail/weaver/kplgjpmkepoonjoliohgeihakmaodlok)
+
+### <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; background-color: #f7f7f7;">Bilin Agent (比邻·Aside) — forward-deployed AI · closed source</div>
+A private desktop AI agent I designed and ship for **Bilin (比邻)**, delivered end-to-end as an FDE engagement: product, front-end, packaging and auto-update across macOS, Windows and Linux. Closed source — shipped as a product, not a demo.
+
+<br/>
+
+## Selected Projects
+
+### <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; background-color: #f7f7f7;">Awesome-Ollama-Server · ⭐ 391</div>
+A modern web console to monitor and benchmark Ollama services — batch detection, live TPS & latency, and a bilingual UI.
+- [View Project](https://github.com/forrany/Awesome-Ollama-Server) &nbsp;·&nbsp; [Live demo](https://ollama.vincentko.top/)
 
 ### <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; background-color: #f7f7f7;">Taobao Auto Clicker</div>
-A Tampermonkey script for automating clicks on Taobao/Tmall at specified times.
+A Tampermonkey script for automating clicks on Taobao/Tmall at scheduled times, with an element picker and timing control.
 - [View Project](https://github.com/forrany/taobao-auto-clicker)
+
+<br/>
+
+## Open Source
+- Contributor to [TencentBlueKing/bk-aidev-agent](https://github.com/TencentBlueKing/bk-aidev-agent) — the open-source AI agent (小鲸) that powers enterprise ops.
 
 <br/>
 
@@ -56,6 +73,8 @@ A Tampermonkey script for automating clicks on Taobao/Tmall at specified times.
   <a href="https://www.linux.org/"><img src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="40" /></a>
 </div>
 
+**Also comfortable with:** Chrome extensions · Electron / Tauri desktop apps · LLM & agent integration
+
 <br/>
 
 ## My Stats
@@ -76,4 +95,5 @@ A Tampermonkey script for automating clicks on Taobao/Tmall at specified times.
 
 <br/>
 
-<!-- **Note:** This is a special repository because its `README.md` (this file) appears on your GitHub profile. -->
+---
+<sub>All projects and opinions here are my own and are not affiliated with, endorsed by, or representative of my employer.</sub>
