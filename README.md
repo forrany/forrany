@@ -4,7 +4,7 @@
     <img src="https://img.shields.io/badge/Blog-3b5998?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog">
   </a>
   <a href="https://weavertab.work">
-    <img src="https://img.shields.io/badge/Weaver-weavertab.work-2F855A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Weaver">
+    <img src="https://img.shields.io/badge/-Weaver-2F855A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Weaver">
   </a>
   <a href="mailto:im.vincentko@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
