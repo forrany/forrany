@@ -26,7 +26,7 @@
 
 ### <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; background-color: #f7f7f7;">Weaver — your new tab, finally tidy</div>
 A new-tab workspace for Chrome that gathers your bookmarks, open tabs and sticky notes into one calm, local-first space — with optional object-level sync in Weaver Pro, and AI Organize on the way.
-- 🌐 [weavertab.work](https://weavertab.work) &nbsp;·&nbsp; 🧩 [Add to Chrome](https://chromewebstore.google.com/detail/weaver/kplgjpmkepoonjoliohgeihakmaodlok)
+- 🌐 [weavertab.work](https://weavertab.work) &nbsp;·&nbsp; 🧩 [Add to Chrome](https://chromewebstore.google.com/detail/weaver/kplgjpmkepoonjoliohgeihakmaodlok) &nbsp;·&nbsp; 🎬 [36s Demo](https://youtu.be/mIKkNkEyK28)
 
 ### <div style="border: 1px solid #ccc; border-radius: 5px; padding: 10px; background-color: #f7f7f7;">Bilin Agent (比邻·Aside) — forward-deployed AI · closed source</div>
 A private desktop AI agent I designed and ship for **Bilin (比邻)**, delivered end-to-end as an FDE engagement: product, front-end, packaging and auto-update across macOS, Windows and Linux. Closed source — shipped as a product, not a demo.
